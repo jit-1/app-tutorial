@@ -1,0 +1,13 @@
+name: "sage-app-example"
+version: "0.1.0"
+description: "really amazing sage app"
+keywords: ""
+authors: "jit-1"
+collaborators: ""
+funding: ""
+license: ""
+homepage: ""
+source:
+  architectures:
+    - "linux/amd64"
+    - "linux/arm64"
